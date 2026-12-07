@@ -1,0 +1,12 @@
+Vercel
+email: tech@pinsandknucklesmerch.com
+password: }i>>L3-a=2hfDV@
+
+Supabase
+email: tech@pinsandknucklesmerch.com
+password: K6eU@n$@KRnqk;L
+
+Git
+email: tech@pinsandknucklesmerch.com
+password: qi2xrz9n2a9ygmi
+
