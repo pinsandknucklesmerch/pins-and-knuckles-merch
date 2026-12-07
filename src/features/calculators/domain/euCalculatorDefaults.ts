@@ -5,7 +5,7 @@ export function createDefaultEuCalculatorItem(index: number): EuCalculatorItemIn
     id: `item-${index}`,
     itemLabel: "",
     garmentId: null,
-    quantity: 50,
+    quantity: 0,
     printPositions: [{ position: "FRONT", colourCount: 1 }],
     embroideryItems: [],
     pkMarkupEnabled: false,

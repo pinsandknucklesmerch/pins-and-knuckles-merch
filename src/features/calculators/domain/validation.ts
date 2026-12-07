@@ -21,7 +21,9 @@ export function validateEuQuantity(
     code: "INVALID_QUANTITY",
     itemId: item.id,
     field: "quantity",
-    message: `EU calculator quantity must be between ${EU_QUANTITY_MIN} and ${EU_QUANTITY_MAX}.`,
+    // message: `EU calculator quantity must be between ${EU_QUANTITY_MIN} and ${EU_QUANTITY_MAX}.`,
+        message: `EU calculator quantity must be between  and `,
+
   };
 }
 
