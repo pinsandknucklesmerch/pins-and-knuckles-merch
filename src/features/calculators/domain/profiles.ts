@@ -9,8 +9,8 @@ export const EU_PROFILE_CODES = [
   EU_US_CLIENTS_PROFILE_CODE,
 ] as const;
 
-export const EU_QUANTITY_MIN = 50;
-export const EU_QUANTITY_MAX = 2000;
+export const EU_QUANTITY_MIN = 1;
+export const EU_QUANTITY_MAX = 1;
 export const EU_PRINT_COLOUR_MIN = 1;
 export const EU_PRINT_COLOUR_MAX = 9;
 
